@@ -1,0 +1,39 @@
+artifact_path: file:C:/Users/kange/RETAKEPA/STUDENT_PACK/mlruns/1/models/m-6ca677561e5b40b4b5c37b2f359dfc4e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.16.1
+model_id: m-6ca677561e5b40b4b5c37b2f359dfc4e
+model_size_bytes: 891473
+model_uuid: m-6ca677561e5b40b4b5c37b2f359dfc4e
+prompts: null
+run_id: bd7c2ca07cce4c8096974c31203ea5c1
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "string", "name": "property_type", "required": true}, {"type":
+    "long", "name": "bedrooms", "required": true}, {"type": "string", "name": "floor_level",
+    "required": true}, {"type": "double", "name": "distance_lrt_km", "required": true},
+    {"type": "string", "name": "furnishing", "required": true}, {"type": "double",
+    "name": "size_sqft", "required": true}, {"type": "long", "name": "age_years",
+    "required": true}, {"type": "string", "name": "area", "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-11 02:02:02.176775'
